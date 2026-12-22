@@ -1,0 +1,20 @@
+# Core (training / evaluation on a pre-computed feature store)
+torch>=2.1
+torchaudio>=2.1
+numpy
+scikit-learn
+tqdm
+# Preprocessing (raw video -> feature store); ffmpeg must also be on PATH
+opencv-python
+soundfile
+transformers          # wav2vec 2.0 XLSR-53
+mediapipe             # Face Mesh / FaceLandmarker
+insightface           # ArcFace R50
+onnxruntime
+onnx
+onnx2torch
+whisperx              # forced word alignment (large-v3-turbo)
+pyphen                # language-aware syllabification
+git+https://github.com/openai/CLIP.git
+# Figures in assets/
+matplotlib

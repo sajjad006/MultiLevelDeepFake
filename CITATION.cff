@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this code or build on this work, please cite the paper below."
+title: "Game-Theoretic Fusion of Multi-Level Audio-Visual Evidence for Deepfake Detection"
+type: software
+license: MIT
+repository-code: "https://github.com/sajjad006/MultiLevelDeepFake"
+authors:
+  - given-names: Sajjad Ahmed
+    family-names: Shaaz
+    affiliation: Jadavpur University
+  - given-names: Saptarshi
+    family-names: Pani
+    affiliation: Jadavpur University
+  - given-names: Rajdeep
+    family-names: Pal
+    affiliation: St Thomas' College of Engineering and Technology
+  - given-names: Sergei
+    family-names: Romanov
+    affiliation: St. Petersburg Electrotechnical University "LETI"
+  - given-names: Dmitrii
+    family-names: Kaplun
+    affiliation: St. Petersburg Electrotechnical University "LETI"
+  - given-names: Ram
+    family-names: Sarkar
+    affiliation: Jadavpur University
+preferred-citation:
+  type: conference-paper
+  title: "Game-Theoretic Fusion of Multi-Level Audio-Visual Evidence for Deepfake Detection"
+  collection-title: "IEEE International Conference on Automatic Face and Gesture Recognition (FG)"
+  year: 2027
+  authors:
+    - given-names: Sajjad Ahmed
+      family-names: Shaaz
+    - given-names: Saptarshi
+      family-names: Pani
+    - given-names: Rajdeep
+      family-names: Pal
+    - given-names: Sergei
+      family-names: Romanov
+    - given-names: Dmitrii
+      family-names: Kaplun
+    - given-names: Ram
+      family-names: Sarkar

@@ -1,5 +1,23 @@
+# data, feature stores, checkpoints, run trees
 processed_multiscale/
 FakeAVCeleb_v1.2/
-fakeavceleb.zip
-env/
+PolyGlotFake/
+lagecy/
+store_*/
+runs/
+runs_*/
+logs/
 checkpoints/
+*.pt
+*.pth
+*.npz
+*.csv
+!havdnet_gt/splits/*
+# archives and environments
+*.zip
+env/
+.venv/
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
